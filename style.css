@@ -1,5 +1,6 @@
 body{font-family: 'Epunda Slab', serif;display:flex;justify-content:center;align-items:center;flex-direction:column;}
 
+
 .main-container1{display:flex;width:1200px;height:630px;margin:0 auto;position: relative;}
 .child-container1{width:600px;height:600px;}
 .child-container2{width:600px;height:600px;background-image: url('images/flower.jpg');background-size: cover;}
@@ -69,3 +70,5 @@ body{font-family: 'Epunda Slab', serif;display:flex;justify-content:center;align
 html{scroll-behavior:smooth;}
 #background1{z-index: -1;position:relative;background-color:rgb(230, 245, 232);height:600px;width:1200px;bottom:400px}
 #background2{z-index: -1;position:relative;background-color:rgb(230, 245, 232);height:10px;width:1200px;bottom:150px}
+#background3{z-index: -1;position:relative;background-color:rgb(230, 245, 232);height:15px;width:1200px;bottom:2520px}
+#background4{z-index: -1;position:relative;background-color:rgb(230, 245, 232);height:15px;width:1200px;bottom:1200px}
